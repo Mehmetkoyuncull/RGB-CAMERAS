@@ -51,11 +51,10 @@ This project explores the operation principles, applications, and technical impl
 
 ---
 
-## 📦 How to Run
-1. Install Intel RealSense SDK.  
-2. Install dependencies (OpenCV, NumPy, etc.).  
-3. Run the desired algorithm file.  
-4. View real-time RGB and depth outputs.
+## 📄 Report
+The source code of the two algorithms is not included in this repository. Their design, implementation steps and results are documented in [`RGB CAMERAS.pdf`](RGB%20CAMERAS.pdf).
+
+To reproduce them, you would need an Intel RealSense camera, the Intel RealSense SDK and Python with OpenCV and NumPy.
 
 ---
 
